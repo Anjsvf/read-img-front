@@ -40,7 +40,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
           <div className="w-8 h-8 bg-brand-500 rounded-lg flex items-center justify-center">
             <Droplets className="w-5 h-5 text-white" />
           </div>
-          <span className="font-display font-bold text-xl">LEITO DE CONTAS DE AGUA E GÁS</span>
+          <span className="font-display font-bold text-xl">Leitor de Mediçâo</span>
         </Link>
 
         <nav className="flex-1 space-y-1">
@@ -82,7 +82,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
           <div className="w-7 h-7 bg-brand-500 rounded-lg flex items-center justify-center">
             <Droplets className="w-4 h-4 text-white" />
           </div>
-          <span className="font-display font-bold">LEITOR</span>
+          <span className="font-display font-bold">Leitor de Mediçâo</span>
         </Link>
         <button onClick={() => setMobileOpen(!mobileOpen)} className="p-2 text-slate-400">
           {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}

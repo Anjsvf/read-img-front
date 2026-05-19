@@ -31,7 +31,7 @@ export default function HomePage() {
       <section className="relative z-10 max-w-6xl mx-auto px-6 pt-20 pb-32 text-center">
         <div className="inline-flex items-center gap-2 glass px-4 py-2 rounded-full text-sm text-brand-400 mb-8 animate-fade-in">
           <Zap className="w-4 h-4" />
-          Powered by Google Gemini AI
+          Leitura por Google Gemini AI
         </div>
 
         <h1 className="font-display text-6xl md:text-8xl font-extrabold leading-none mb-6 animate-fade-up">
@@ -68,7 +68,7 @@ export default function HomePage() {
             {
               icon: Shield,
               title: 'Seguro e privado',
-              desc: 'Seus dados protegidos com JWT, bcrypt e criptografia de ponta.',
+              desc: 'Seus dados protegidos com criptografia de ponta.',
               delay: 'animate-delay-100',
             },
             {
@@ -129,7 +129,7 @@ export default function HomePage() {
 
       {/* Footer */}
       <footer className="relative z-10 border-t border-white/5 py-8 text-center text-slate-600 text-sm">
-        © {new Date().getFullYear()} MeterRead. Todos os direitos reservados.
+        © {new Date().getFullYear()} leitor de medição. Todos os direitos reservados.
       </footer>
     </main>
   )
